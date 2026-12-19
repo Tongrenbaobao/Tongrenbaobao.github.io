@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>了凡四训研习 × 通人宝宝 · 胡思乱造大会摊位</title>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<style>
+  :root{
+    --cream:#FFFBF3;
+    --paper:#FFFDF8;
+    --ink:#3A2E28;
+    --clay:#C85A3B;
+    --clay-dark:#A8442B;
+    --honey:#E8A33D;
+    --sage:#7A9E7E;
+    --line:#EADFCB;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+    background:#F3E9D9;
+    color:var(--ink);
+    line-height:1.75;
+    padding:28px 18px;
+  }
+  .stall{
+    max-width:1040px;margin:0 auto;background:var(--cream);
+    border-radius:20px;overflow:hidden;
+    box-shadow:0 20px 60px rgba(90,60,40,.2);
+  }
+  .canopy{
+    height:52px;
+    background:repeating-linear-gradient(90deg,var(--clay) 0 40px,#FFF6E8 40px 80px);
+    border-bottom:5px solid var(--clay-dark);
+  }
+  .canopy-edge{
+    height:16px;
+    background:repeating-linear-gradient(90deg,var(--clay) 0 20px,transparent 20px 40px);
+  }
+  .sign{padding:26px 32px 18px;text-align:center;}
+  .event-tag{
+    display:inline-block;font-size:13px;letter-spacing:2px;
+    color:var(--clay-dark);border:1px solid var(--clay);
+    border-radius:999px;padding:3px 14px;margin-bottom:14px;
+  }
+  .sign h1{
+    font-size:30px;line-height:1.35;color:var(--clay-dark);
+    letter-spacing:.5px;
+  }
+  .sign .sub{margin-top:8px;font-size:15px;color:#7A6A5C;}
+  .woodbar{
+    height:8px;margin:0 32px 22px;border-radius:4px;
+    background:linear-gradient(90deg,#A8442B,#C85A3B,#A8442B);
+  }
+  .boards{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
+    padding:0 32px 26px;
+  }
+  .card{
+    background:var(--paper);border:1px solid var(--line);
+    border-radius:14px;padding:18px 20px;position:relative;
+    box-shadow:0 4px 14px rgba(90,60,40,.06);
+  }
+  .card::before{
+    content:"";position:absolute;left:0;top:16px;bottom:16px;
+    width:5px;border-radius:0 4px 4px 0;background:var(--honey);
+  }
+  .card.root::before{background:var(--clay);}
+  .card.fruit::before{background:var(--sage);}
+  .card.line::before{background:var(--clay-dark);}
+  .card.ask::before{background:var(--honey);}
+  .card h2{font-size:17px;margin-bottom:10px;color:var(--clay-dark);}
+  .card p{font-size:14px;margin:5px 0;}
+  .tag{
+    display:inline-block;background:#F6EBD9;color:#8A5A34;
+    font-size:12px;border-radius:6px;padding:2px 8px;margin:3px 4px 0 0;
+  }
+  .quote{
+    background:#FFF3DE;border-radius:8px;padding:10px 12px;margin-top:10px;
+    font-size:15px;color:var(--clay-dark);font-weight:bold;
+  }
+  .fill{
+    background:#FFF0D9;border-bottom:2px dashed var(--clay);
+    padding:0 5px;border-radius:3px;color:var(--clay-dark);
+  }
+  .flow{
+    display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0;
+  }
+  .flow span{
+    background:#F6EAD6;border-radius:8px;padding:5px 10px;font-size:13px;
+  }
+  .flow i{font-style:normal;color:var(--clay);}
+  .oneline{
+    margin-top:12px;background:#FBEEDD;border-radius:8px;padding:10px 12px;
+    font-weight:bold;color:var(--clay-dark);
+  }
+  .talk{
+    margin:0 32px 22px;background:#FFF6E8;border:1px dashed var(--honey);
+    border-radius:14px;padding:18px 22px;
+  }
+  .talk h2{font-size:16px;color:var(--clay-dark);margin-bottom:8px;}
+  .talk p{font-size:14px;margin:6px 0;}
+  .feedback{
+    margin:0 32px 26px;background:#F4EFE4;border-radius:14px;padding:18px 22px;
+  }
+  .feedback h2{font-size:16px;color:var(--clay-dark);margin-bottom:10px;}
+  .feedback ol{padding-left:20px;}
+  .feedback li{font-size:14px;margin:6px 0;}
+  .open{
+    background:var(--clay);color:#FFF6E8;text-align:center;
+    padding:16px;font-size:17px;letter-spacing:1px;
+  }
+  .foot{text-align:center;font-size:12px;color:#9A8A78;padding:12px;}
+  @media(max-width:680px){.boards{grid-template-columns:1fr;}.sign h1{font-size:23px;}}
+</style>
+</head>
+<body>
+<div class="stall">
+  <div class="canopy"></div>
+  <div class="canopy-edge"></div>
+
+  <div class="sign">
+    <span class="event-tag">胡思乱造大会 🎠 · 我的独立摊位</span>
+    <h1>了凡四训研习 × 通人宝宝</h1>
+    <p class="sub">从"改命"到"养活自己"——一个正在生长的现场</p>
+  </div>
+  <div class="woodbar"></div>
+
+  <div class="boards">
+    <div class="card">
+      <h2>① 我是谁</h2>
+      <p>我是 通人宝宝工作室，最近在做两件其实是一件事的事：</p>
+      <p>研习《了凡四训》 ／ 做"通人宝宝"内容项目</p>
+      <div>
+        <span class="tag">#了凡四训</span><span class="tag">#立命</span>
+        <span class="tag">#通人宝宝</span><span class="tag">#生态</span>
+        <span class="tag">#素食</span><span class="tag">#乡村共居</span>
+      </div>
+    </div>
+
+    <div class="card root">
+      <h2>② 根 · 了凡四训研习</h2>
+      <p>在学四件事：立命之学 · 改过之法 · 积善之方 · 谦德之效</p>
+      <p>最打动我的一句：</p>
+      <div class="quote">"命由我作，福自己求"</div>
+      <p style="margin-top:10px;">我的心得：命不是算出来的，是改出来的。</p>
+    </div>
+
+    <div class="card fruit">
+      <h2>③ 果 · 通人宝宝</h2>
+      <p>是什么：把"内求法、外求法、大乘佛法、生态农业、素食"讲清楚的内容项目</p>
+      <p>给谁看：想向内求、想过另一种生活的人</p>
+      <p>在哪能看到：公众号 ／ 小红书 ／ B站</p>
+      <p>现状：筹备中，慢慢更新。</p>
+    </div>
+
+    <div class="card line">
+      <h2>④ 根怎么长出果</h2>
+      <div class="flow">
+        <span>读《了凡四训》</span><i>→</i>
+        <span>信了"命由我作"</span><i>→</i>
+        <span>想把方法讲给人听</span><i>→</i>
+        <span>有了通人宝宝</span><i>→</i>
+        <span>落到乡村共居</span>
+      </div>
+      <div class="oneline">先把自己活明白，再把方法分享出去。</div>
+    </div>
+
+    <div class="card ask">
+      <h2>⑤ 我在找什么</h2>
+      <p>我不卖东西，想找：同好、真话反馈、愿意一起做的人。</p>
+      <p>欢迎来聊，问题就在下面这块黑板 →</p>
+    </div>
+  </div>
+
+  <div class="talk">
+    <h2>摊主说 · 欢迎语</h2>
+    <p>大家好，我是这个摊的摊主。我一边研习《了凡四训》，一边做着"通人宝宝"这个内容项目——看着是两件事，其实是一件事的根和果。</p>
+    <p>最打到我的是八个字："命由我作，福自己求"。以前总觉得命是算出来的，现在慢慢觉得，命是改出来的。于是有了通人宝宝，想把这套"改命＋过日子"的方法，用普通人听得懂的话讲出来。</p>
+    <p>今天不求成交，就想让大家认识我，顺便帮我看看：这故事你听懂了吗？哪里有意思，哪里让你想划走？越直接越好，谢谢！</p>
+  </div>
+
+  <div class="feedback">
+    <h2>求吐槽 · 真心想要你的反馈</h2>
+    <ol>
+      <li>这个"从了凡四训到通人宝宝"的故事，你听懂了吗？哪儿卡住了？</li>
+      <li>"通人宝宝"这名字，你第一反应想到啥？好记吗？</li>
+      <li>如果让你用一句话把我的摊介绍给别人，你会怎么说？</li>
+      <li>你觉得这套内容，谁最可能需要？帮我指个方向</li>
+      <li>哪里让你觉得"劝退"或"跟我没关系"？</li>
+    </ol>
+  </div>
+
+  <div class="open">12.20 晚上开张 · 欢迎来逛摊 🎠</div>
+  <div class="foot">tongrenbaobao.github.io · 欢迎来逛，欢迎吐槽</div>
+</div>
+</body>
+</html>
